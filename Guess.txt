@@ -1,0 +1,16 @@
+# Number Guess Game Trick
+
+print("Socho koi number (1 se 10 ke beech)")
+input("Ready ho jao aur Enter dabao...")
+
+print("\nStep 1: Number ko 3 se multiply karo")
+print("Step 2: Result me 2 add karo")
+print("Step 3: Fir se 3 se multiply karo")
+
+# Final answer user se lo
+final = int(input("\nAb final answer batao: "))
+
+# Trick formula
+original = (final - 6) // 9
+
+print("\n😎 Tumne socha tha:", original)
